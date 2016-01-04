@@ -4,6 +4,7 @@ Example CMM configs here: <a href="http://www.curse.com/mc-mods/minecraft/226406
 You can see how the button is being handled in this class <a href="https://github.com/superzanti/ServerSync/blob/master/src/main/java/com/superzanti/serversync/GuiScreenHandler.java">GuiScreenHandler.java</a>
 
 ![buttonidslow](https://cloud.githubusercontent.com/assets/12557419/11999462/7ccff3aa-ab23-11e5-8205-4f2fcd489e2f.png)
+<br>*Menu background by: JadedCat, example is using Agrarian Skies 2 pack*
 
 <details>
 <summary>Button Definition</summary>
