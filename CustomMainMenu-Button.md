@@ -1,3 +1,8 @@
+In this example the button is set up in position 6004 so your button ID would be 6004.<br>
+Example CMM configs here: <a href="http://www.curse.com/mc-mods/minecraft/226406-custom-main-menu">CMM</a>
+
+You can see how the button is being handled in this class <a href="https://github.com/superzanti/ServerSync/blob/master/src/main/java/com/superzanti/serversync/GuiScreenHandler.java">GuiScreenHandler.java</a>
+
 ![buttonidslow](https://cloud.githubusercontent.com/assets/12557419/11999462/7ccff3aa-ab23-11e5-8205-4f2fcd489e2f.png)
 
 <details>
@@ -252,8 +257,3 @@ storagevariables {
 }
 ```
 </details>
-
-In this example the button has been set up in position 6004 so your button ID would be 6004.
-There's also a bunch of example CMM configs here <a href="http://www.curse.com/mc-mods/minecraft/226406-custom-main-menu">CMM</a>
-
-You can see how the button is being handled in this class <a href="https://github.com/superzanti/ServerSync/blob/master/src/main/java/com/superzanti/serversync/GuiScreenHandler.java">GuiScreenHandler.java</a>
