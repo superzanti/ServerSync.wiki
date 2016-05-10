@@ -1,3 +1,5 @@
+Serversync no longer uses CMM, leaving this here in case it's useful to anyone.
+
 In this example the button is set up in position 6004 so your button ID would be 6004.<br>
 Example CMM configs here: <a href="http://www.curse.com/mc-mods/minecraft/226406-custom-main-menu">CMM</a>
 
