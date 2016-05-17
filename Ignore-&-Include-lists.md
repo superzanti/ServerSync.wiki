@@ -1,3 +1,5 @@
+Currently the server and client configs are synchronized and the server will overwrite any changes made on the clients config, this will change.
+
 To ignore a mod during the update/deletion process add it's file name to the MOD_IGNORE_LIST including extension:
 
     S:MOD_IGNORE_LIST <
