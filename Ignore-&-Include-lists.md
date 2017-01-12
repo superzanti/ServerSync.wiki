@@ -12,10 +12,10 @@ Configs by default are not synced, to include a config file in the sync process 
        myClientConfig.cfg
     >
 
-To add a custom directory to be synchronized add it's name to the DIRECTORY_INCLUDE_LIST, these directories are evaluated from the base minecraft directory (one step above your mods directory) and will include all files in sub directories below e.g. myCustomDirectory will include myCustomSubDirectory where myCustomDirectory/myCustomSubDirectory will include only myCustomSubDirectory and any child directories:
+To add a custom directory to be synchronized add it's name to the DIRECTORY_INCLUDE_LIST, these directories are evaluated from the base minecraft directory (one step above your mods directory) and will include all files in sub directories below e.g. Directory will include both Directory and SubDirectory where Directory/SubDirectory will include only SubDirectory and any child directories:
 
     S:DIRECTORY_INCLUDE_LIST <
        mods
-       myCustomDirectory
-       myCustomDirectory/myCustomSubDirectory
+       Directory
+       Directory/SubDirectory
     >
