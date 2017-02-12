@@ -1,8 +1,11 @@
 ## Basic Functionality:
 
-Install serversync on server and client as normal, (mods folder of your desired minecraft instance).
+Put serversync.jar in the root directory of your minecraft instance (folder with mods & configs etc).
 
-Run/Double click serversync{ver}.jar from mods folder (or create shortcut)
+Client: 
+- Run/Double click serversync{ver}.jar from mods folder (or create shortcut)
+Server:
+- Pass "server" as an argument to serversync.jar (java -jar serversync.jar server)
 
 #### Program flow
 Update mods on server ----»»[ run Serversync on clients ----»»[ launch Minecraft and connect
