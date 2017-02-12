@@ -9,6 +9,7 @@ Server:
 - Pass "server" as an argument to serversync.jar (java -jar serversync{ver}.jar server)
 
 If you are on windows you can adapt my lazy server start script:
+
     @echo off
     SETLOCAL
     for %%f in (forge*.jar) do (SET forge=%%~nxf)
