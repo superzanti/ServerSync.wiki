@@ -6,7 +6,7 @@ Client:
 - Run/Double click serversync{ver}.jar from mods folder (or create shortcut)
 
 Server:
-- Pass "server" as an argument to serversync.jar (java -jar serversync.jar server)
+- Pass "server" as an argument to serversync.jar (java -jar serversync{ver}.jar server)
 
 #### Program flow
 Update mods on server ----»»[ run Serversync on clients ----»»[ launch Minecraft and connect
