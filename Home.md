@@ -4,6 +4,7 @@ Put serversync.jar in the root directory of your minecraft instance (folder with
 
 Client: 
 - Run/Double click serversync{ver}.jar from mods folder (or create shortcut)
+
 Server:
 - Pass "server" as an argument to serversync.jar (java -jar serversync.jar server)
 
