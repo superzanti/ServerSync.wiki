@@ -9,13 +9,13 @@ Server:
 - Pass "server" as an argument to serversync.jar (java -jar serversync{ver}.jar server)
 
 If you are on windows you can adapt my lazy server start script:
-@echo off
-SETLOCAL
-for %%f in (forge*.jar) do (SET forge=%%~nxf)
-for %%f in (serversync*.jar) do (SET serversync=%%~nxf)
-start "Minecraft Server" java -Xms2g -Xmx2g -jar %forge% nogui
-start "ServerSync Server" java -jar %serversync% server
-ENDLOCAL
+    @echo off
+    SETLOCAL
+    for %%f in (forge*.jar) do (SET forge=%%~nxf)
+    for %%f in (serversync*.jar) do (SET serversync=%%~nxf)
+    start "Minecraft Server" java -Xms2g -Xmx2g -jar %forge% nogui
+    start "ServerSync Server" java -jar %serversync% server
+    ENDLOCAL
 
 #### Program flow
 Update mods on server ----»»[ run Serversync on clients ----»»[ launch Minecraft and connect
