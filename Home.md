@@ -6,7 +6,7 @@ Client:
 - Run/Double click serversync{ver}.jar (or create shortcut)
 
 Server:
-- Pass "server" as an argument to serversync.jar (java -jar serversync{ver}.jar server)
+- The server mode can be started from the command line or batch scripts using "java -jar serversync.jar server"
 
 If you are on windows you can adapt my lazy server start script:
 
