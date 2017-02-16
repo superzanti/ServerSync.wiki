@@ -1,7 +1,7 @@
 Create a folder on the server named: "clientmods".
 ![Server directory](http://s32.postimg.org/dl3toovfp/grab_server.png)
 
-in serversync.cfg change: 
+in config/serversync/serversync-server.cfg change: 
 
     B:PUSH_CLIENT_MODS=false
     to
