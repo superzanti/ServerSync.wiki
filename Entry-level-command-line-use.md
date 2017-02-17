@@ -1,7 +1,22 @@
 ````
+java -jar serversync.jar
+````
+Passing arguments on the command line (or in batch files) is done after you call the program in question. 
+
+In our case we are calling java and passing it a flag "-jar" (java run a jar file if you could).
+
+Then we pass what we want java to run, serversync (java run serversync please).
+
+The second part of the call: 
+````
+serversync.jar server
+````
+Much the same, we are calling serversync and passing it the argument "server" (serversync run as a server bro)
+
+All together we get: (java kind sir run serversync in server mode if you could my good hotmun), or in boring syntax:
+````
 java -jar serversync.jar server
 ````
-Passing arguments on the command line (or in batch files) is done after you call the item in question, in our case we are calling java and passing it serversync as an argument, however we are also passing server as an argument to serversync. Basically all this does is send a string into the main program which we can use to change the behavior slightly (such as running in server mode).
 
 ````
 @echo off
