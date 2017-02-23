@@ -9,6 +9,7 @@ Client:
 
 Server:
 - The server mode can be started from the command line or batch scripts using "java -jar serversync.jar server"
+- If you are using the ForgeLoaded version of ServerSync then just put the jar in the mods folder and forge will load it for you
 
 If you are on windows you can adapt my lazy server start script:
 
