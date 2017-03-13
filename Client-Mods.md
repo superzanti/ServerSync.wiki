@@ -1,3 +1,7 @@
+E.G. mods that only run on the client side (optifine, neat)
+
+Although you could use this to sync a specific set of mods for whatever reason.
+
 Create a folder on the server named: "clientmods".
 ![Server directory](http://s32.postimg.org/dl3toovfp/grab_server.png)
 
