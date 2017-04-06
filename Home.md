@@ -1,6 +1,6 @@
 ## Basic Functionality:
 
-Put serversync.jar in base folder of minecraft (folder with mods & configs etc).
+Put serversync.jar in base folder of minecraft (one with mods folder & configs folder etc).
 
 ![Root Folder](http://i67.tinypic.com/1z5t550.png)
 
