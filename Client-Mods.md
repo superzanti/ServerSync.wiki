@@ -1,4 +1,4 @@
-E.G. mods that only run on the client side (optifine, neat)
+E.G. mods that only run on the client side ([Optifine](https://optifine.net/home), [Neat](https://minecraft.curseforge.com/projects/neat))
 
 Although you could use this to sync a specific set of mods for whatever reason.
 
