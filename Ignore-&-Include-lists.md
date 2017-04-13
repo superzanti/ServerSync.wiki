@@ -20,7 +20,7 @@ Configs by default are not synced, to include a config file in the sync process 
 
 Directory list does not support glob patterns.
 
-To add a custom folder to be synchronized add it's name to the folder_INCLUDE_LIST, these directories are evaluated from the base minecraft folder (one step above your mods folder) and will include all files in sub directories below e.g. folder will include both folder and Subfolder where folder/Subfolder will include only Subfolder and any child directories:
+To add a custom folder to be synchronized add it's name to the DIRECTORY_INCLUDE_LIST, these directories are evaluated from the base minecraft folder (one step above your mods folder) and will include all files in sub directories below e.g. folder will include both folder and Subfolder where folder/Subfolder will include only Subfolder and any child directories:
 
     S:DIRECTORY_INCLUDE_LIST <
        mods
