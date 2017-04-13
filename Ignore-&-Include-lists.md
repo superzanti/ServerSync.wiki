@@ -1,21 +1,29 @@
-To ignore a mod during the update/deletion process add it's file name to the MOD_IGNORE_LIST including extension:
+These lists support [glob](http://docs.oracle.com/javase/tutorial/essential/io/fileOps.html#glob) patterns.
 
-    S:MOD_IGNORE_LIST <
-       myMod.jar
-       myBlocks.jar
+Paths are relative to Minecrafts base folder.
+
+To ignore a mod during the update/deletion process add it's relative path or glob pattern name to the FILE_IGNORE_LIST (note that old config files may call this MOD_IGNORE_LIST):
+
+    S:FILE_IGNORE_LIST <
+       mods/myMod.jar // Specifically the file myMod.jar in the mods folder
+       mods/blocks/* // Everything in the blocks folder inside the mods folder
+       catpics/*.whoneedsthese // All files in catpics with the extension .whoneedsthese
+       **/*.jar // All jar files in all syncable folders
     >
 
 Configs by default are not synced, to include a config file in the sync process add it's file name to the CONFIG_INCLUDE_LIST including extension:
 
     S:CONFIG_INCLUDE_LIST <
-       myConfig.cfg
+       my*.cfg
        myClientConfig.cfg
     >
 
-To add a custom directory to be synchronized add it's name to the DIRECTORY_INCLUDE_LIST, these directories are evaluated from the base minecraft directory (one step above your mods directory) and will include all files in sub directories below e.g. Directory will include both Directory and SubDirectory where Directory/SubDirectory will include only SubDirectory and any child directories:
+Directory list does not support glob patterns.
+
+To add a custom folder to be synchronized add it's name to the folder_INCLUDE_LIST, these directories are evaluated from the base minecraft folder (one step above your mods folder) and will include all files in sub directories below e.g. folder will include both folder and Subfolder where folder/Subfolder will include only Subfolder and any child directories:
 
     S:DIRECTORY_INCLUDE_LIST <
        mods
-       Directory
-       Directory/SubDirectory
+       folder
+       folder/Subfolder
     >
