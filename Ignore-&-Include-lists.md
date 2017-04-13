@@ -1,6 +1,6 @@
 These lists support [glob](http://docs.oracle.com/javase/tutorial/essential/io/fileOps.html#glob) patterns.
 
-Paths are relative to Minecrafts base folder.
+Paths for the FILE_IGNORE_LIST are relative to Minecrafts base folder.
 
 To ignore a mod during the update/deletion process add it's relative path or glob pattern name to the FILE_IGNORE_LIST (note that old config files may call this MOD_IGNORE_LIST):
 
@@ -11,10 +11,12 @@ To ignore a mod during the update/deletion process add it's relative path or glo
        **/*.jar // All jar files in all syncable folders
     >
 
+Paths for the CONFIG_INCLUDE_LIST are relative to the config folder.
+
 Configs by default are not synced, to include a config file in the sync process add it's file name to the CONFIG_INCLUDE_LIST including extension:
 
     S:CONFIG_INCLUDE_LIST <
-       my*.cfg
+       my*.cfg // Evaluates to config/my*.cfg
        myClientConfig.cfg
     >
 
