@@ -11,7 +11,7 @@ Client:
 Server:
 - The server mode can be started from the command line or batch scripts using "java -jar serversync.jar server"
 - ServerSync can be placed in the mods folder to be loaded by forge when you start the Minecraft server
-- If you are running serversync standalone then make sure to exit using the command "exit" or ctrl-c, this lets serversync save it's serverside log properly
+- If you are running serversync standalone then make sure to exit using ctrl-c, this lets serversync save it's serverside log properly
 
 If you are on windows you can adapt my lazy server start script:
 
