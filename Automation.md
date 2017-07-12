@@ -28,7 +28,7 @@ java -jar %pathToLauncher%\Minecraft.exe Bob
 SET pathToMinecraft="path..."
 SET pathToLauncher="path..."
 
-java -jar %pathToMinecraft%\serversync.jar progress-only
+java -jar %pathToMinecraft%\serversync.jar silent
 java -jar %pathToLauncher%\Minecraft.exe Bob bobssupersecurepassword 127.0.0.1:38067
 ````
 Note that we have not used START so ServerSync will block until completion in this script and we wont prematurely open up Minecraft
