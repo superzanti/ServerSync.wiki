@@ -15,3 +15,9 @@ This will cause ServerSync to run it's sync process and automatically close on c
 Either of these can be added to a startup script used to run ServerSync and then open Minecraft (directly or through the launcher) to have a more streamlined workflow.
 
 As of this time ServerSync has no way to sync from within a running forge environment, an unfortunate side effect of how forge works.
+
+Example startup script:
+````batchfile
+java -jar %pathToMinecraft%\serversync.jar progress-only
+java -jar %pathToLauncher%\Minecraft.exe Bob bobssupersecurepassword 127.0.0.1:38067
+````
