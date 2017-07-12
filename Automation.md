@@ -2,12 +2,12 @@
 
 You may want to automate the process of running ServerSync before starting Minecraft, if so there are two command-line/terminal switches/options available for that very purpose.
 
-````CSS
+````cool
 progress-only
 ````
 This will cause ServerSync to run it's sync process and automatically close on completion, during the process ServerSync will display a GUI indicating progress.
 
-````CSS
+````cool
 silent
 ````
 This will cause ServerSync to run it's sync process and automatically close on completion, this option will run in a headless state, no GUI or indication will be presented other than messages printed to the console that it was started from (if any, usually only debug)
