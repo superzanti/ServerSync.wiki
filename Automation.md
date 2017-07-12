@@ -16,7 +16,14 @@ Either of these can be added to a startup script used to run ServerSync and then
 
 As of this time ServerSync has no way to sync from within a running forge environment, an unfortunate side effect of how forge works.
 
-Example startup script for Minecraft:
+Example startup scripts for Minecraft:
+````batchfile
+SET pathToMinecraft="path..."
+SET pathToLauncher="path..."
+
+java -jar %pathToMinecraft%\serversync.jar progress-only
+java -jar %pathToLauncher%\Minecraft.exe Bob
+````
 ````batchfile
 SET pathToMinecraft="path..."
 SET pathToLauncher="path..."
