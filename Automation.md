@@ -1,6 +1,6 @@
 #### Requires Client (2.6.13.1+)
 
-You may want to automate the process of running ServerSync before starting Minecraft, if so there are two command-line/terminal switches/options available for that very purpose.
+You may want to automate the process of running ServerSync before starting, if so there are two command-line/terminal switches/options available for that very purpose.
 
 ````cool
 progress-only
@@ -16,7 +16,7 @@ Either of these can be added to a startup script used to run ServerSync and then
 
 As of this time ServerSync has no way to sync from within a running forge environment, an unfortunate side effect of how forge works.
 
-Example startup script:
+Example startup script for Minecraft:
 ````batchfile
 SET pathToMinecraft="path..."
 SET pathToLauncher="path..."
