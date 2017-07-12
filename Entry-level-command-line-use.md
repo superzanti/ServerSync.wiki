@@ -21,10 +21,10 @@ java -jar serversync.jar server
 ````batchfile
 @echo off
 SETLOCAL
-for %%f in (forge*.jar) do (SET forge=%%~nxf)
-for %%f in (serversync*.jar) do (SET serversync=%%~nxf)
-start "Minecraft Server" java -Xms2g -Xmx2g -jar %forge% nogui
-start "ServerSync Server" java -jar %serversync% server
+FOR %%f IN (forge*.jar) DO (SET forge=%%~nxf)
+FOR %%f IN (serversync*.jar) DO (SET serversync=%%~nxf)
+START "Minecraft Server" java -Xms2g -Xmx2g -jar %forge% nogui
+START "ServerSync Server" java -jar %serversync% server
 ENDLOCAL
 ````
 Here we have a script, the problem we want to solve: 
@@ -35,12 +35,12 @@ Considerations:
 - We dont want to have to update the script every time versions change
 
 ````batchfile
-for %%f in (forge*.jar) do (SET forge=%%~nxf)
+FOR %%f IN (forge*.jar) DO (SET forge=%%~nxf)
 ````
 Loop through files that match (forge(anything).jar) and put the filename in the variable "forge"
 
 ````batchfile
-start "Minecraft Server" java -Xms2g -Xmx2g -jar %forge% nogui
+START "Minecraft Server" java -Xms2g -Xmx2g -jar %forge% nogui
 ````
 Start is a program like java or serversync, it has a required first argument which becomes the title of the started window "Minecraft Server".
 %forge% <- Access the variable we created earlier and place it here
@@ -49,8 +49,8 @@ This script uses start as we need to open two processes, if we had our script li
 ````batchfile
 @echo off
 SETLOCAL
-for %%f in (forge*.jar) do (SET forge=%%~nxf)
-for %%f in (serversync*.jar) do (SET serversync=%%~nxf)
+FOR %%f IN (forge*.jar) DO (SET forge=%%~nxf)
+FOR %%f IN (serversync*.jar) DO (SET serversync=%%~nxf)
 java -Xms2g -Xmx2g -jar %forge% nogui <-- blocks here until completion
 java -jar %serversync% server
 ENDLOCAL
