@@ -18,6 +18,9 @@ As of this time ServerSync has no way to sync from within a running forge enviro
 
 Example startup script:
 ````batchfile
+SET pathToMinecraft="path..."
+SET pathToLauncher="path..."
+
 java -jar %pathToMinecraft%\serversync.jar progress-only
 java -jar %pathToLauncher%\Minecraft.exe Bob bobssupersecurepassword 127.0.0.1:38067
 ````
