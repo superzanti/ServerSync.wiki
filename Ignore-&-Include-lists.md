@@ -14,7 +14,7 @@ To ignore a mod during the update/deletion process add it's relative path or glo
 
 Paths for the CONFIG_INCLUDE_LIST are relative to the config folder.
 
-Configs by default are not synced, to include a config file in the sync process add it's file name to the CONFIG_INCLUDE_LIST including extension:
+Configs by default are not synced, to include a config file in the sync process add it's file name to the CONFIG_INCLUDE_LIST:
 
     S:CONFIG_INCLUDE_LIST <
        my*.cfg // Evaluates to config/my*.cfg
