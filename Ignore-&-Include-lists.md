@@ -20,7 +20,7 @@ Configs by default are not synced, to include a config file in the sync process 
        myClientConfig.cfg
     >
 
-Alternatively if you wish to use a blacklist pattern for configs just include the config folder in the directory_include_list and add rules as usual to the file_ignore_list.
+Alternatively if you wish to use a blacklist pattern for configs just include the config folder in the DIRECTORY_INCLUDE_LIST and add rules as usual to the FILE_IGNORE_LIST.
 
 Directory list does not support glob patterns.
 
