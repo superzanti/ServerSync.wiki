@@ -8,6 +8,7 @@ To ignore a mod during the update/deletion process add it's relative path or glo
     S:FILE_IGNORE_LIST <
        mods/myMod.jar // Specifically the file myMod.jar in the mods folder
        mods/blocks/* // Everything in the blocks folder inside the mods folder
+       mods/other/** // Everything in the other folder and subfolders
        catpics/*.whoneedsthese // All files in catpics with the extension .whoneedsthese
        **/*.jar // All jar files in all syncable folders
     >
