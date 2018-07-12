@@ -6,3 +6,5 @@ To do this we:
 3. In the pre-launch field add: $INST_JAVA -jar serversync-{your version of serversync}.jar progress-only
 
 If you don't want to see any GUI during the sync process then you can use the 'silent' argument.
+
+Credits to [ShrunkenQuasar78522](https://minecraft.curseforge.com/members/ShrunkenQuasar78522) on MinecraftCurseforge for suggesting this.
