@@ -23,11 +23,11 @@ If you are on windows you can adapt my lazy server start script:
     start "ServerSync Server" java -jar %serversync% server
     ENDLOCAL
 
-#### Program flow
-Server admin
+## Program flow
+### Server admin
 Update mods on server ----»»[ restart server
 
-Client (user / player)
+### Client (user / player)
 run ServerSync ----»»[ launch Minecraft and connect
 
 
