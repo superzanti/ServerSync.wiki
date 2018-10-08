@@ -24,5 +24,10 @@ If you are on windows you can adapt my lazy server start script:
     ENDLOCAL
 
 #### Program flow
-Update mods on server ----»»[ run Serversync on clients ----»»[ launch Minecraft and connect
+Server admin
+Update mods on server ----»»[ restart server
+
+Client (user / player)
+run ServerSync ----»»[ launch Minecraft and connect
+
 
