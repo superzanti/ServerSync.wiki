@@ -13,7 +13,7 @@ Server:
 - ServerSync can be placed in the mods folder to be loaded by forge when you start the Minecraft server
 - If you are running serversync standalone then make sure to exit using ctrl-c, this lets serversync save it's serverside log properly
 
-If you are on windows you can adapt my lazy server start script:
+If you are on windows you can adapt my lazy server start script (put this in a .bat file):
 ````
 @echo off
 SETLOCAL
