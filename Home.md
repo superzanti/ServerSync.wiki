@@ -14,14 +14,19 @@ Server:
 - If you are running serversync standalone then make sure to exit using ctrl-c, this lets serversync save it's serverside log properly
 
 If you are on windows you can adapt my lazy server start script:
+````
+@echo off
+SETLOCAL
+SET server_name=My Fancy Server
+SET forge_java_arguments=-Xms2g -Xmx2g
+SET serversync_java_arguments=
 
-    @echo off
-    SETLOCAL
-    for %%f in (forge*.jar) do (SET forge=%%~nxf)
-    for %%f in (serversync*.jar) do (SET serversync=%%~nxf)
-    start "Minecraft Server" java -Xms2g -Xmx2g -jar %forge% nogui
-    start "ServerSync Server" java -jar %serversync% server
-    ENDLOCAL
+for %%f in (forge*.jar) do (SET forge=%%~nxf)
+for %%f in (serversync*.jar) do (SET serversync=%%~nxf)
+start "Forge - %server_name%" java %forge_java_arguments% -jar %forge% nogui
+start "ServerSync - %server_name%" java %serversync_java_arguments% -jar %serversync% server
+ENDLOCAL
+````
 
 ## Program flow
 ### Server admin
