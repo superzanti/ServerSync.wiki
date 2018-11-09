@@ -13,7 +13,9 @@ Server:
 - ServerSync can be placed in the mods folder to be loaded by forge when you start the Minecraft server
 - If you are running serversync standalone then make sure to exit using ctrl-c, this lets serversync save it's serverside log properly
 
-If you are on windows you can adapt my lazy server start script (put this in a .bat file):
+## Bonus optionals
+If you are on windows you can adapt my lazy server start script (put this in a .bat file), this would replace the standard start_server.bat.
+This script gives you a maintenance free way to start both serversync and forge without needing to update the script every time you update either forge or serversync.
 
 ````
 @echo off
