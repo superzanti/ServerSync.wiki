@@ -4,16 +4,14 @@ E.G. mods that only run on the client side ([Optifine](https://optifine.net/home
 
 Although you could use this to sync a specific set of mods for whatever reason.
 
-Create a folder on the server named: "clientmods".
-![Server directory](http://s32.postimg.org/dl3toovfp/grab_server.png)
+Create a folder on the server named: "clientmods" in the root minecraft directory.
+e.g. .minecraft/clientmods
 
 in config/serversync/serversync-server.cfg change: 
 
     B:PUSH_CLIENT_MODS=false
     to
     B:PUSH_CLIENT_MODS=true
-
-Mods in the clientmods folder will automatically be added to the mod_ignore_list.
 
 Should you as a client wish to refuse client mods from the server then change:
 
