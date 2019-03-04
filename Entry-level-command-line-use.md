@@ -25,6 +25,7 @@ All together we get: (java kind sir run serversync in server mode if you could m
 java -jar serversync.jar server
 ````
 
+## Batch files (scripts)
 ````batchfile
 @echo off
 SETLOCAL
