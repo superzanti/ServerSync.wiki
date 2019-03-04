@@ -2,6 +2,8 @@
 On windows you can click in the explorer url bar and type either of **cmd** or **powershell**.
 Also on windows you can shift + right click in a folder and pick 'open cmd here' or 'open powershell here'.
 
+## The basics
+
 ````batchfile
 java -jar serversync.jar
 ````
