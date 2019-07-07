@@ -22,6 +22,7 @@ Alternative server starting methods:
   - Known Issues:
     - Forge will complain about calling exit()
     - The logging from SS will be haphazard throughout the Forge logs and is not really related, causing noise.
+    - ServerSync will be tied to the Minecraft server process & lifecycle
 
 
 ## Bonus optionals
