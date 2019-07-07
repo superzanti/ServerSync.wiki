@@ -19,6 +19,9 @@ Some of what this gives you:
 
 Alternative server starting methods:
 - ServerSync can be placed in the mods folder to be loaded by forge when you start the Minecraft server (not recommended)
+  - Known Issues:
+    - Forge will complain about calling exit()
+    - The logging from SS will be haphazard throughout the Forge logs and is not really related, causing noise.
 
 
 ## Bonus optionals
