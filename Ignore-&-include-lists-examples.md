@@ -1,3 +1,17 @@
+### Include the folder _bob_ in the _bobs-things_ folder
+```
+S:DIRECTORY_INCLUDE_LIST <
+   bobs-things/bob
+>
+```
+
+Files that would be included:
+* bobs-things/bob/foobar.jar
+* bobs-things/bob/cool-stuff/bing.jar
+
+Files that would **not** be included:
+* bobs-things/all-about-this.txt
+
 ### Ignore all _.disabled_ files
 ```
 S:FILE_IGNORE_LIST <
