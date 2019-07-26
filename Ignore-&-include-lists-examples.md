@@ -1,8 +1,8 @@
-`
+```
 S:FILE_IGNORE_LIST <
    **/*.disabled
 >
-`
+```
 
 **/ - Any folder
 *.disabled - Any file that has the extension .disabled
