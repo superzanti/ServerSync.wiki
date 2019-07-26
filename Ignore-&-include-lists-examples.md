@@ -7,7 +7,7 @@ S:FILE_IGNORE_LIST <
 
 **/ - Any folder
 
-*.disabled - Any file that has the extension .disabled
+*.disabled - Any file that ends with .disabled
 
 Examples files this pattern would match:
 * foobar.disabled
