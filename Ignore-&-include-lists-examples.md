@@ -6,6 +6,7 @@ S:FILE_IGNORE_LIST <
 ```
 
 **/ - Any folder
+
 *.disabled - Any file that has the extension .disabled
 
 Examples files this pattern would match:
@@ -24,6 +25,7 @@ S:FILE_IGNORE_LIST <
 ```
 
 **/ - Any folder
+
 *dangerous* - Any file that has dangerous somewhere in its name
 
 Examples files this pattern would match:
@@ -45,6 +47,7 @@ S:FILE_IGNORE_LIST <
 ```
 
 mods/ - Specifically the mods folder (not sub folders)
+
 bobs-mod.jar - Specifically the file that has the name bobs-mod.jar
 
 Examples files this pattern would match:
