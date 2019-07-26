@@ -26,7 +26,7 @@ S:FILE_IGNORE_LIST <
 
 **/ - Any folder
 
-*dangerous* - Any file that has dangerous somewhere in its name
+\*dangerous\* - Any file that has dangerous somewhere in its name
 
 Examples files this pattern would match:
 * foobar-is-dangerous.jar
