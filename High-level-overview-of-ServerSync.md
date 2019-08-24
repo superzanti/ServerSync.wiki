@@ -3,9 +3,8 @@ Terminology:
 * _Server specific file_ - A file that only needs to be on the server and not the client (server tools usually)
 * _clientmods_ - ServerSyncs specific directory for handling client specific files that the server is suggesting the client should have
 
-ServerSync acts like a mirror:
-Server has: 🎂 🎁 🐟
-Client has : 🎂 🍥 ⚔
+ServerSync acts like a mirror;
+server has; 🎂 🎁 🐟 client has; 🎂 🍥 ⚔
 
 Transfer:
 <table>
