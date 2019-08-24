@@ -10,17 +10,17 @@ Client has : 🎂 🍥 ⚔
 Transfer:
 <table>
 <tbody>
-<tr><td>🎂</td><td>🎁</td><td>🐟</td><td></td><td></td></tr>
-<tr><td>❔</td><td>↓</td><td>↓</td><td></td><td></td></tr>
-<tr><td>🎂</td><td>🎁</td><td>🐟</td><td>🍥</td><td>⚔</td></tr>
+<tr><th>Server:</th><td>🎂</td><td>🎁</td><td>🐟</td><td></td><td></td></tr>
+<tr><th></th><td>❔</td><td>↓</td><td>↓</td><td></td><td></td></tr>
+<tr><th>Client:</th><td>🎂</td><td>🎁</td><td>🐟</td><td>🍥</td><td>⚔</td></tr>
 </tbody>
 </table>
 
 File deletion:
 <table>
 <tbody>
-<tr><td>🎂</td><td>🎁</td><td>🐟</td><td>🍥</td><td>⚔</td></tr>
-<tr><td>✔</td><td>✔</td><td>✔</td><td>❌</td><td>❌</td></tr>
+<tr><th>Client:</th><td>🎂</td><td>🎁</td><td>🐟</td><td>🍥</td><td>⚔</td></tr>
+<tr><th></th><td>✔</td><td>✔</td><td>✔</td><td>❌</td><td>❌</td></tr>
 </tbody>
 </table>
 
