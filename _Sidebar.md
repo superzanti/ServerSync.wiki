@@ -1,4 +1,4 @@
 **How to guides**
-<ul>
-<li><a href="https://github.com/superzanti/ServerSync/wiki/Entry-level-command-line-use">Using the command line</a></li>
-</ul>
+* (Using the command line)[https://github.com/superzanti/ServerSync/wiki/Entry-level-command-line-use]
+* (Excluding files from sync or deletion)[https://github.com/superzanti/ServerSync/wiki/Ignore-&-include-lists-examples]
+
