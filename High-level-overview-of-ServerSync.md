@@ -1,7 +1,7 @@
 Terminology:
-* Client specific file - A file that only needs to be on the client and not the server (Optifine is one example)
-* Server specific file - A file that only needs to be on the server and not the client (server tools usually)
-* clientmods - ServerSyncs specific directory for handling client specific files that the server is suggesting the client should have
+* _Client specific file_ - A file that only needs to be on the client and not the server (Optifine is one example)
+* _Server specific file_ - A file that only needs to be on the server and not the client (server tools usually)
+* _clientmods_ - ServerSyncs specific directory for handling client specific files that the server is suggesting the client should have
 
 ServerSync acts like a mirror:
 Server has: 🎂 🎁 🐟
