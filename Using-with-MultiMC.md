@@ -1,3 +1,6 @@
+**Related pages**
+* [Automation](https://github.com/superzanti/ServerSync/wiki/Automation)
+
 A rather convenient way to use ServerSync is to use [MultiMC](https://multimc.org/) and add a custom command to the pre launch phase of your instance, this will automatically run ServerSync before opening Minecraft which keeps you nice and in sync with your server of choice.
 
 To do this we:
