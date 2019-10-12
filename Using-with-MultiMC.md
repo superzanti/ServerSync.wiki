@@ -8,6 +8,6 @@ To do this we:
 $INST_JAVA -jar serversync-2.6.12.jar progress-only
 ```
 
-If you don't want to see any GUI during the sync process then you can use the 'silent' argument.
+If you don't want to see any GUI during the sync process then you can use the `silent` argument instead of `progress-only`.
 
 Credits to [ShrunkenQuasar78522](https://minecraft.curseforge.com/members/ShrunkenQuasar78522) on MinecraftCurseforge for suggesting this.
