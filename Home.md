@@ -2,8 +2,6 @@
 
 Put serversync.jar in base folder of minecraft (one with mods folder & configs folder etc).
 
-![Root Folder](http://i67.tinypic.com/1z5t550.png)
-
 Client: 
 - Make sure ServerSync is in minecraft's root folder on the client side
 - Run/Double click serversync{ver}.jar (or create shortcut)
