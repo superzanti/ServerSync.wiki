@@ -1,5 +1,5 @@
 These lists support [glob](http://docs.oracle.com/javase/tutorial/essential/io/fileOps.html#glob) patterns.
-Handy playground [globtester](http://www.globtester.com/)
+Handy playground [globtester](https://globster.xyz/)
 
 Paths for the FILE_IGNORE_LIST are relative to Minecrafts base folder.
 
