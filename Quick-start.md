@@ -1,6 +1,6 @@
 ## Standard usage (recommended)
 ### Server
-Put `ServerSync.jar` or `ServerSync-server.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
+Put `ServerSync.jar` or `ServerSyncServer.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
 
 Create a batch/shell script that starts ServerSync like so: `java -jar serversync-{version}.jar server`.
 <details><summary>Example script for windows</summary>
@@ -28,7 +28,7 @@ ENDLOCAL
 </details>
 
 ### Client
-Put `ServerSync.jar` or `ServerSync-client.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
+Put `ServerSync.jar` or `ServerSyncClient.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
 
 #### What's the difference between the `jar` and `exe` files?
 Pretty icons 👍.
@@ -36,12 +36,12 @@ Pretty icons 👍.
 ## Non-standard usage (forge 1.14 +)
 ### Server
 1. Put `ServerSync Forge Loader` in your servers mods
-2. Put `ServerSync.jar` or `ServerSync-server.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
+2. Put `ServerSync.jar` or `ServerSyncServer.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
 
 The forge loader mod will start ServerSync for you after the normal Minecraft server has finished starting.
 
 ### Client
-Put `ServerSync.jar` or `ServerSync-client.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
+Put `ServerSync.jar` or `ServerSyncClient.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
 
 ## Non-standard usage (forge 1.12 and below)
 ### Server
@@ -50,4 +50,4 @@ Put `ServerSync.jar` or `ServerSync-client.exe` in the root Minecraft folder e.g
 Forge will start ServerSync for you after the normal Minecraft server has finished starting.
 
 ### Client
-Put `ServerSync.jar` or `ServerSync-client.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
+Put `ServerSync.jar` or `ServerSyncClient.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
