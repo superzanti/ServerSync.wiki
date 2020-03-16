@@ -30,6 +30,9 @@ ENDLOCAL
 ### Client
 Put `ServerSync.jar` or `ServerSync-client.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
 
+#### What's the difference between the `jar` and `exe` files?
+Pretty icons 👍.
+
 ## Non-standard usage (forge 1.14 +)
 ### Server
 1. Put `ServerSync Forge Loader` in your servers mods
