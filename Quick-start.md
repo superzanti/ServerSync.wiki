@@ -39,3 +39,12 @@ The forge loader mod will start ServerSync for you after the normal Minecraft se
 
 ### Client
 Put `ServerSync.jar` or `ServerSync-client.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
+
+## Non-standard usage (forge 1.12 and below)
+### Server
+1. Put `ServerSync.jar` in your servers mods
+
+Forge will start ServerSync for you after the normal Minecraft server has finished starting.
+
+### Client
+Put `ServerSync.jar` or `ServerSync-client.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
