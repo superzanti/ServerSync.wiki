@@ -48,7 +48,7 @@ Pretty icons 👍.
 
 ## Non-standard usage (forge 1.14 +)
 ### Server
-1. Put `ServerSync Forge Loader` in your servers mods
+1. Put [ServerSync Forge Loader](https://github.com/rheimus/serversync-forge-loader) in your servers mods
 2. Put `ServerSync.jar` or `ServerSyncServer.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
 
 The forge loader mod will start ServerSync for you after the normal Minecraft server has finished starting.
