@@ -2,7 +2,11 @@
 ### Server
 Put `ServerSync.jar` or `ServerSyncServer.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
 
+#### Starting the server (JAR)
 Create a batch/shell script that starts ServerSync like so: `java -jar serversync-{version}.jar server`.
+#### Starting the server (EXE)
+Either run the exe as normal or start it in a script like so: `START ServerSyncServer.exe`.
+
 <details><summary>Example script for windows</summary>
 
 ```bat
@@ -30,7 +34,10 @@ ENDLOCAL
 ### Client
 Put `ServerSync.jar` or `ServerSyncClient.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
 
-#### What's the difference between the `jar` and `exe` files?
+#### Running the client
+Run the jar or exe file as you normally would, configure the details of the server you are connecting to and press `Sync`.
+
+### What's the difference between the `jar` and `exe` files?
 Pretty icons 👍.
 
 ## Non-standard usage (forge 1.14 +)
