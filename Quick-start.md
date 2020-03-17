@@ -31,11 +31,15 @@ ENDLOCAL
 
 </details>
 
+<br><br>
+
 ### Client
 Put `ServerSync.jar` or `ServerSyncClient.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
 
 #### Running the client
 Run the jar or exe file as you normally would, configure the details of the server you are connecting to and press `Sync`.
+
+<br><br>
 
 ### What's the difference between the `jar` and `exe` files?
 Pretty icons 👍.
