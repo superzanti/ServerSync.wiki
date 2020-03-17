@@ -40,6 +40,8 @@ Run the jar or exe file as you normally would, configure the details of the serv
 ### What's the difference between the `jar` and `exe` files?
 Pretty icons 👍.
 
+<br><br><br><br>
+
 ## Non-standard usage (forge 1.14 +)
 ### Server
 1. Put `ServerSync Forge Loader` in your servers mods
