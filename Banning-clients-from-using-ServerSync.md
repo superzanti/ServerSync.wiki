@@ -2,6 +2,8 @@ There may be times where you wish to stop a particular user from accessing Serve
 
 To do this you can make use of the file `banned-ips.json`, this is the same file that Minecraft servers use.
 
+If you do not have this file then create it in the same folder as ServerSync.
+
 Structure:
 ```
 [
