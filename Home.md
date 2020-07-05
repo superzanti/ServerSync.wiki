@@ -7,7 +7,7 @@ Client:
 - Run/Double click serversync{ver}.jar (or create shortcut)
 
 Server:
-- The server mode can be started from the command line or batch scripts using "java -jar serversync.jar server"
+- The server mode can be started from the command line or batch scripts using "java -jar serversync.jar --server"
 - If you are running ServerSync standalone then make sure to exit using ctrl-c
 
 Some of what this gives you:
