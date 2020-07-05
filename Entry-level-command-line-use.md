@@ -19,13 +19,13 @@ Then we pass what we want java to run, serversync (java run serversync please).
 
 The second part of the call: 
 ````batchfile
-serversync.jar server
+serversync.jar --server
 ````
 Much the same, we are calling serversync and passing it the argument "server" (serversync run as a server bro)
 
 All together we get: (java kind sir run serversync in server mode if you could my good hotmun), or in boring syntax:
 ````batchfile
-java -jar serversync.jar server
+java -jar serversync.jar --server
 ````
 
 ## Batch files (scripts)
@@ -35,7 +35,7 @@ SETLOCAL
 FOR %%f IN (forge*.jar) DO (SET forge=%%~nxf)
 FOR %%f IN (serversync*.jar) DO (SET serversync=%%~nxf)
 START "Minecraft Server" java -Xms2g -Xmx2g -jar %forge% nogui
-START "ServerSync Server" java -jar %serversync% server
+START "ServerSync Server" java -jar %serversync% --server
 ENDLOCAL
 ````
 Here we have a script, the problem we want to solve: 
@@ -63,7 +63,7 @@ SETLOCAL
 FOR %%f IN (forge*.jar) DO (SET forge=%%~nxf)
 FOR %%f IN (serversync*.jar) DO (SET serversync=%%~nxf)
 java -Xms2g -Xmx2g -jar %forge% nogui <-- blocks here until completion
-java -jar %serversync% server
+java -jar %serversync% --server
 ENDLOCAL
 ```` 
 
