@@ -3,7 +3,7 @@
 Put `ServerSync.jar` or `ServerSyncServer.exe` in the root Minecraft folder e.g. Minecraft/ServerSync.jar. This will be the same level that the mods/ folder exists at.
 
 #### Starting the server (JAR)
-Create a batch/shell script that starts ServerSync like so: `java -jar serversync-{version}.jar server`.
+Create a batch/shell script that starts ServerSync like so: `java -jar serversync-{version}.jar --server`.
 #### Starting the server (EXE)
 Either run the exe as normal or start it in a script like so: `START ServerSyncServer.exe`.
 
@@ -24,7 +24,7 @@ for %%f in (serversync*.jar) do (SET serversync=%%~nxf)
 
 rem Start the things...
 START "Forge - %server_name%" java %forge_java_arguments% -jar %forge% nogui
-START "ServerSync - %server_name%" java %serversync_java_arguments% -jar %serversync% server
+START "ServerSync - %server_name%" java %serversync_java_arguments% -jar %serversync% --server
 
 ENDLOCAL
 ```
