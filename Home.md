@@ -37,7 +37,7 @@ SET serversync_java_arguments=
 for %%f in (forge*.jar) do (SET forge=%%~nxf)
 for %%f in (serversync*.jar) do (SET serversync=%%~nxf)
 start "Forge - %server_name%" java %forge_java_arguments% -jar %forge% nogui
-start "ServerSync - %server_name%" java %serversync_java_arguments% -jar %serversync% server
+start "ServerSync - %server_name%" java %serversync_java_arguments% -jar %serversync% --server
 ENDLOCAL
 ````
 
