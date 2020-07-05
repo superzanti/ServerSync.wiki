@@ -1,3 +1,6 @@
+## Related links
+* [Command line arguments](https://github.com/superzanti/ServerSync/wiki/Command-line-arguments)
+
 ## Starting a terminal / command line
 On windows you can click in the explorer url bar and type either of **cmd** or **powershell**.
 
