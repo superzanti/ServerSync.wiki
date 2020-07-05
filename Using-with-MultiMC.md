@@ -8,9 +8,9 @@ To do this we:
 2. Go to the settings for the instance (right click the instance -> Edit Instance -> Settings -> Custom Commands)
 3. In the pre-launch field add: $INST_JAVA -jar serversync-{your version of serversync}.jar progress-only e.g.
 ```
-$INST_JAVA -jar serversync-2.6.12.jar progress-only
+$INST_JAVA -jar serversync-2.6.12.jar --progress
 ```
 
-If you don't want to see any GUI during the sync process then you can use the `silent` argument instead of `progress-only`.
+If you don't want to see any GUI during the sync process then you can use the `--silent` argument instead of `--progress`.
 
 Credits to [ShrunkenQuasar78522](https://minecraft.curseforge.com/members/ShrunkenQuasar78522) on MinecraftCurseforge for suggesting this.
