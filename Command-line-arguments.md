@@ -10,3 +10,5 @@
 
 `-s`, `--server` - Run in server mode.
 
+`-i`, `--ignore` - A glob pattern or series of patterns to ignore during the sync process, for clients this will ignore files during the delete phase, for servers this will stop files from being sent to clients.
+
