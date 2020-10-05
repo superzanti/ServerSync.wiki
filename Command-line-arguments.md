@@ -8,5 +8,5 @@ Unless otherwise specified these arguments will replace the values present in th
 | `-o`, `--progress` | Run the client in 'progress only' mode, this will show the GUI but will auto sync and close once complete. | java -jar serversync.jar -o |
 | `-q`, `--silent` | Run in client mode without any GUI, i.e. headless | java -jar serversync.jar -q |
 | `-s`, `--server` | Run in server mode. | java -jar serversync.jar -s |
-| `-i`, `--ignore` | A glob pattern or series of patterns to ignore during the sync process. <br>For clients this will ignore files during the delete phase. <br>For servers this will stop files from being sent to clients. | -i mods/\*\*/\*.ignore mods/Optifine.jar otherfiles/coolstuff/\*\* |
-
+| `-i`, `--ignore` | A glob pattern or series of patterns to ignore during the sync process. <br>For clients this will ignore files during the delete phase. <br>For servers this will stop files from being sent to clients. | java -jar serversync.jar -i mods/\*\*/\*.ignore mods/Optifine.jar otherfiles/coolstuff/\*\* |
+| `-l`, `--lang` | A language code for setting the UI language, e.g. zh_CN or en_US *Note* that there is limited language support at the moment | java -jar serversync.jar -l zh_CN |
