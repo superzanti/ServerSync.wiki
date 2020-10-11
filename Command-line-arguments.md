@@ -10,3 +10,4 @@ Unless otherwise specified these arguments will replace the values present in th
 | `-s`, `--server` | Run in server mode. | java -jar serversync.jar -s |
 | `-i`, `--ignore` | A glob pattern or series of patterns to ignore during the sync process. <br>For clients this will ignore files during the delete phase. <br>For servers this will stop files from being sent to clients. | java -jar serversync.jar -i mods/\*\*/\*.ignore mods/Optifine.jar otherfiles/coolstuff/\*\* |
 | `-l`, `--lang` | A language code for setting the UI language, e.g. zh_CN or en_US *Note* that there is limited language support at the moment see: [Languages](https://github.com/superzanti/ServerSync/tree/master/src/main/resources/assets/serversync/lang) | java -jar serversync.jar -l zh_CN |
+| `-r`, `--root` | Set the root directory to serve from (e.g. Minecraft root) | java -jar serversync.jar -r ~/Instances/MegaMinecraft |
