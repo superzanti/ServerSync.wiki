@@ -1,9 +1,5 @@
 ### Include the folder _bob_ in the _bobs-things_ folder
-```
-S:DIRECTORY_INCLUDE_LIST <
-   bobs-things/bob
->
-```
+JSON format
 ```
 {
   "files": {
@@ -11,6 +7,12 @@ S:DIRECTORY_INCLUDE_LIST <
     "ignore": []
   }
 }
+```
+Old style config
+```
+S:DIRECTORY_INCLUDE_LIST <
+   bobs-things/bob
+>
 ```
 
 Files that would be included:
@@ -21,17 +23,19 @@ Files that would **not** be included:
 * bobs-things/all-about-this.txt
 
 ### Ignore all _.disabled_ files
-```
-S:FILE_IGNORE_LIST <
-   **/*.disabled
->
-```
+JSON format
 ```
 {
   "files": {
     "ignore": ["**/*.disabled"]
   }
 }
+```
+Old style config
+```
+S:FILE_IGNORE_LIST <
+   **/*.disabled
+>
 ```
 
 **/ - Any folder
@@ -47,17 +51,19 @@ Example files this pattern would **not** match:
 * foobar.jar
 
 ### Ignore all files with _dangerous_ somewhere in the name
-```
-S:FILE_IGNORE_LIST <
-   **/*dangerous*
->
-```
+JSON format
 ```
 {
   "files": {
     "ignore": ["**/*dangerous*"]
   }
 }
+```
+Old style config
+```
+S:FILE_IGNORE_LIST <
+   **/*dangerous*
+>
 ```
 
 **/ - Any folder
@@ -76,17 +82,19 @@ Example files this pattern would **not** match:
 * foobar.jar
 
 ### Ignore the file _bobs-mod.jar_ in the _mods_ folder
-```
-S:FILE_IGNORE_LIST <
-   mods/bobs-mod.jar
->
-```
+JSON format
 ```
 {
   "files": {
     "ignore": ["mods/bobs-mod.jar"]
   }
 }
+```
+Old style config
+```
+S:FILE_IGNORE_LIST <
+   mods/bobs-mod.jar
+>
 ```
 
 mods/ - Specifically the mods folder (not sub folders)
