@@ -4,6 +4,14 @@ S:DIRECTORY_INCLUDE_LIST <
    bobs-things/bob
 >
 ```
+```
+{
+  "files": {
+    "include": ["bobs-things/bob/**"]
+    "ignore": []
+  }
+}
+```
 
 Files that would be included:
 * bobs-things/bob/foobar.jar
@@ -17,6 +25,13 @@ Files that would **not** be included:
 S:FILE_IGNORE_LIST <
    **/*.disabled
 >
+```
+```
+{
+  "files": {
+    "ignore": ["**/*.disabled"]
+  }
+}
 ```
 
 **/ - Any folder
@@ -36,6 +51,13 @@ Example files this pattern would **not** match:
 S:FILE_IGNORE_LIST <
    **/*dangerous*
 >
+```
+```
+{
+  "files": {
+    "ignore": ["**/*dangerous*"]
+  }
+}
 ```
 
 **/ - Any folder
@@ -58,6 +80,13 @@ Example files this pattern would **not** match:
 S:FILE_IGNORE_LIST <
    mods/bobs-mod.jar
 >
+```
+```
+{
+  "files": {
+    "ignore": ["mods/bobs-mod.jar"]
+  }
+}
 ```
 
 mods/ - Specifically the mods folder (not sub folders)
