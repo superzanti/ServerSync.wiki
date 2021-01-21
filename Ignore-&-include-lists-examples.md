@@ -1,5 +1,5 @@
 ### Include the folder _bob_ in the _bobs-things_ folder
-JSON format
+JSON format 3.7+
 ```
 {
   "files": {
