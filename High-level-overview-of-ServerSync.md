@@ -1,3 +1,5 @@
+From version 4 directories can be configured to be either mirror or push.
+
 Terminology:
 * _Client specific file_ - A file that only needs to be on the client and not the server (Optifine is one example)
 * _Server specific file_ - A file that only needs to be on the server and not the client (server tools usually)
