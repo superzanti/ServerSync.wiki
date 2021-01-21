@@ -1,5 +1,5 @@
 ### Include the folder _bob_ in the _bobs-things_ folder
-JSON format 3.7+
+JSON format (3.7+)
 ```
 {
   "files": {
@@ -23,7 +23,7 @@ Files that would **not** be included:
 * bobs-things/all-about-this.txt
 
 ### Ignore all _.disabled_ files
-JSON format
+JSON format (3.7+)
 ```
 {
   "files": {
@@ -51,7 +51,7 @@ Example files this pattern would **not** match:
 * foobar.jar
 
 ### Ignore all files with _dangerous_ somewhere in the name
-JSON format
+JSON format (3.7+)
 ```
 {
   "files": {
@@ -82,7 +82,7 @@ Example files this pattern would **not** match:
 * foobar.jar
 
 ### Ignore the file _bobs-mod.jar_ in the _mods_ folder
-JSON format
+JSON format (3.7+)
 ```
 {
   "files": {
