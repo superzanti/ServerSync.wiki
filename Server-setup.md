@@ -1,3 +1,4 @@
+These instructions apply to v4+
 ## serversync-server.json
 
 ### Including files in the sync
