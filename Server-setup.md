@@ -4,8 +4,10 @@
 Add a file or a glob pattern to the `include` list of the `files` object.
 ```
 {
-  "files": {
-    include: ["mods/**"]
+  "rules": {
+    "files": {
+      include: ["mods/**"]
+    }
   }
 }
 ```
@@ -18,9 +20,11 @@ Common patterns:
 Including files is great but you probably want to clean up old versions or random mods that already exist in the destination so that a client can actually connect to your server, do this with directory rules.
 ```
 {
-  "directories": [
-    { "path": "mods", "mode": "mirror" }
-  ]
+  "rules": {
+    "directories": [
+      { "path": "mods", "mode": "mirror" }
+    ]
+  }
 }
 ```
 This configures the mods folder to be in _mirror_ mode, which will tell the client to clean up any files that don't exist in the server folder. e.g.
