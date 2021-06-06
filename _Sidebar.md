@@ -7,3 +7,6 @@
 
 **Multiple profile management**
 * [MultiMC (recommended)](https://github.com/superzanti/ServerSync/wiki/Using-with-MultiMC)
+
+**Troubleshooting**
+* [Troubleshooting](https://github.com/superzanti/ServerSync/wiki/troubleshooting)
