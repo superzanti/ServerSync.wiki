@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Nothing happens when running serversync.jar
 Your java file associations may have been corrupted
 ### Fixes
