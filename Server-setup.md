@@ -23,7 +23,8 @@ Including files is great but you probably want to clean up old versions or rando
 {
   "rules": {
     "directories": [
-      { "path": "mods", "mode": "mirror" }
+      { "path": "mods", "mode": "mirror" },
+      { "path": "config", "mode": "push" }
     ]
   }
 }
