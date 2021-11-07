@@ -1,4 +1,4 @@
-⚠ Clients can refuse client-only mods, so do not rely on this for critical sync files.
+⚠ Clients can refuse client-only mods, do not rely on this for critical sync files.
 
 ## What are client mods?
 Mods that only run on the client side, e.g. ([Optifine](https://optifine.net/home), [Neat](https://minecraft.curseforge.com/projects/neat))
