@@ -20,9 +20,9 @@ Common patterns:
 ### Serving client only mods (optional)
 Client only mods are things like optifine or NEAT that do not need to be loaded server side.
 
-Specific support for this concept: https://github.com/superzanti/ServerSync/wiki/Client-Mods
+Specific support for this concept: [Client mods](https://github.com/superzanti/ServerSync/wiki/Client-Mods)
 
-Alternative way to achieve the same thing: https://github.com/superzanti/ServerSync/wiki/(Server)-Redirecting-files
+Alternative way to achieve the same thing: [Redirecting files](https://github.com/superzanti/ServerSync/wiki/Redirecting-files)
 
 ### Managing directories
 Including files is great but you probably want to clean up old versions or random mods that already exist in the destination so that a client can actually connect to your server, do this with directory rules.
