@@ -19,6 +19,7 @@ Common patterns:
 
 ### Serving client only mods (optional)
 Client only mods are things like optifine or NEAT that do not need to exist on the server.
+
 https://github.com/superzanti/ServerSync/wiki/Client-Mods
 
 ### Managing directories
