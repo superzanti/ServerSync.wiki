@@ -23,3 +23,7 @@ Add an entry to the `redirect` list of `serversync-server.json`
 }
 ```
 This will take files that match the provided glob pattern and sync them to the provided location instead.
+
+### Limitations
+- Redirects are relative to 'root', i.e. where serversync is executing they can not move files higher than that (intentional)
+- `..` is not supported
