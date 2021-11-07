@@ -1,5 +1,5 @@
 These instructions apply to v4+
-## serversync-server.json
+## serversync-server.json (located at the same level as serversync.(jar|exe))
 
 ### Including files in the sync
 Add a file or a glob pattern to the `include` list of the `files` object.
