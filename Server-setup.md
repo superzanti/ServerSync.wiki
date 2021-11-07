@@ -1,5 +1,5 @@
-These instructions apply to v4+
-## serversync-server.json (located at the same level as serversync.(jar|exe))
+These instructions apply to v4+, config files moved to root from 4.0 onwards, i.e. the same level as serversync.(jar|exe)
+## serversync-server.json
 
 ### Including files in the sync
 Add a file or a glob pattern to the `include` list of the `files` object.
