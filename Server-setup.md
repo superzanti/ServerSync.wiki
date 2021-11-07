@@ -36,10 +36,10 @@ Including files is great but you probably want to clean up old versions or rando
 ```
 This configures the mods folder to be in _mirror_ mode, which will tell the client to clean up any files that don't exist in the server folder. e.g.
 
-server   | client
----      | ---
-mods/🐟 | mods/🐟
-mods/🚗 |  
-| | mods/🍊
+server   | client | resolved |
+---      | ---    | --- |
+mods/🐟 | mods/🐟 | mods/🐟 |
+mods/🚗 |          | mods/🚗 |
+| | mods/🍊       |  |
 
 `mods/🍊` would be deleted as it does not exist on the server, and `mods/🚗` would be transferred as it does not exist on the client, `mods/🐟` would be tested to see if it is the same file as the server.
