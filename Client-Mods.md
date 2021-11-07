@@ -20,7 +20,7 @@ Switch push client mods to true
 ```
 
 ### Client
-Make sure refuse client mods is false, if you want to use your own client side mods instead of the servers suggestions then set refuse client mods to true and install your own preferred mods.
+Make sure refuse client mods is false (default), if you want to use your own client side mods instead of the servers suggestions then set refuse client mods to true and install your own preferred mods.
 ```
 {
   "general": {
