@@ -1,13 +1,20 @@
-NOTE: Clients can refuse client-only mods, so do not rely on this for critical sync files.
+⚠ Clients can refuse client-only mods, so do not rely on this for critical sync files.
 
-## What type of files are client mods?
+## What are client mods?
 Mods that only run on the client side, e.g. ([Optifine](https://optifine.net/home), [Neat](https://minecraft.curseforge.com/projects/neat))
 
-## How does it work?
-Create a folder on the server named: "clientmods" in the root minecraft directory.
-e.g. .minecraft/clientmods
+These do not need to be loaded server side so they should not be put in the `mods/` folder.
 
-This folder should **not** be added to the directory include list.
+## How
+Create a folder on the server named: "clientmods" in the root minecraft directory.
+```
+.minecraft/
+    serversync.jar
+    clientmods/
+        client-only-cool-mod.jar
+```
+
+This folder should **not** be added to the directory include list, serversync will include it for you if `push_client_mods` is `true`
 
 ### Server
 Switch push client mods to true
