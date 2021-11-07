@@ -21,6 +21,7 @@ Common patterns:
 Client only mods are things like optifine or NEAT that do not need to be loaded server side.
 
 Specific support for this concept: https://github.com/superzanti/ServerSync/wiki/Client-Mods
+
 Alternative way to achieve the same thing: https://github.com/superzanti/ServerSync/wiki/(Server)-Redirecting-files
 
 ### Managing directories
