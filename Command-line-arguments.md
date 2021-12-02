@@ -5,7 +5,7 @@ Unless otherwise specified these arguments will replace the values present in th
 | `-h`, `--help` | Show help text related to running serversync from the command line | java -jar serversync.jar -h |
 | `-a`, `--address=127.0.0.1` | The address of the server to connect to, this is only relevant when running in client mode. | java -jar serversync.jar -a 127.0.0.1 |
 | `-p`, `--port=12345` | The port of the serversync server, for the server side this is what port you are serving on, for the client this is what port you are connecting to. | java -jar serversync.jar -p 12345 |
-| `-o`, `--progress` | Run the client in 'progress only' mode, this will show the GUI but will auto sync and close once complete. | java -jar serversync.jar -o |
+| `-o`, `--progress` | Run the client in 'progress only' mode, this will show progress without a GUI and close once complete. | java -jar serversync.jar -o |
 | `-q`, `--silent` | Run in client mode without any GUI, i.e. headless | java -jar serversync.jar -q |
 | `-s`, `--server` | Run in server mode. | java -jar serversync.jar -s |
 | `-i`, `--ignore` | A glob pattern or series of patterns to ignore during the sync process. <br>For clients this will ignore files during the delete phase. <br>For servers this will stop files from being sent to clients. | java -jar serversync.jar -i mods/\*\*/\*.ignore mods/Optifine.jar otherfiles/coolstuff/\*\* |
