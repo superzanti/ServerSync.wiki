@@ -3,8 +3,9 @@
 ### Availability
 4.0.0+
 
-### Use case
-I have some files that are not required by the server but are needed in a specific location on the client.
+### Use cases
+- I have some files that are not required by the server but are needed in a specific location on the client.
+- I have files on the server that should be in a different location on the client.
 
 ### How
 Add an entry to the `redirect` list of `serversync-server.json`
