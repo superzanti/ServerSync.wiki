@@ -44,4 +44,8 @@ mods/🐟 | mods/🐟 | mods/🐟 |
 mods/🚗 |          | mods/🚗 |
 | | mods/🍊       |  |
 
-`mods/🍊` would be deleted as it does not exist on the server, and `mods/🚗` would be transferred as it does not exist on the client, `mods/🐟` would be tested to see if it is the same file as the server.
+`mods/🍊` would be deleted as it does not exist on the server 
+
+`mods/🚗` would be transferred as it does not exist on the client
+
+`mods/🐟` would be tested to see if it is the same file as the server.
