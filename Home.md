@@ -1,6 +1,15 @@
 ## Getting Started
 - [Quick Start](https://github.com/superzanti/ServerSync/wiki/Quick-start)
 
+### Clients (i.e. the players)
+- Run ServerSync.jar (or ServerSyncClient.exe)
+
+### Servers (i.e. the hosts)
+#### Basic
+- [Server Setup](https://github.com/superzanti/ServerSync/wiki/Server-setup)
+#### Advanced
+- [Redirecting where files end up on the clients](https://github.com/superzanti/ServerSync/wiki/Redirecting-files)
+
 Make sure that:
 - serversync.jar is in the base folder where minecraft lives (with mods & configs folder etc).
 
