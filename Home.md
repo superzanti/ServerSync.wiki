@@ -2,13 +2,22 @@
 - [Quick Start](https://github.com/superzanti/ServerSync/wiki/Quick-start)
 
 ### Clients (i.e. the players)
+#### Basic
 - Run ServerSync.jar (or ServerSyncClient.exe)
+#### Advanced
+- [Ignoring files during sync, e.g. don't delete my client mod](https://github.com/superzanti/ServerSync/wiki/Ignore-&-include-lists-examples)
+- [Automatic Sync at startup](https://github.com/superzanti/ServerSync/wiki/Using-with-MultiMC)
 
 ### Servers (i.e. the hosts)
 #### Basic
 - [Server Setup](https://github.com/superzanti/ServerSync/wiki/Server-setup)
 #### Advanced
 - [Redirecting where files end up on the clients](https://github.com/superzanti/ServerSync/wiki/Redirecting-files)
+- [Command Line Arguments](https://github.com/superzanti/ServerSync/wiki/Command-line-arguments)
+- [Blocking users](https://github.com/superzanti/ServerSync/wiki/Banning-clients-from-using-ServerSync)
+
+## Common Problems
+[Troubleshooting](https://github.com/superzanti/ServerSync/wiki/troubleshooting)
 
 ## Bonus optionals
 Example batch script for starting ServerySync in parallel with Forge Server.
