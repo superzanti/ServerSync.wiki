@@ -1,31 +1,11 @@
-## Basic Functionality:
+## Getting Started
+- [Quick Start](https://github.com/superzanti/ServerSync/wiki/Quick-start)
 
-Put serversync.jar in base folder of minecraft (one with mods folder & configs folder etc).
-
-Client: 
-- Make sure ServerSync is in minecraft's root folder on the client side
-- Run/Double click serversync{ver}.jar (or create shortcut)
-
-Server:
-- The server mode can be started from the command line or batch scripts using "java -jar serversync.jar --server"
-- If you are running ServerSync standalone then make sure to exit using ctrl-c
-
-Some of what this gives you:
-- A standalone console specific to ServerSync (no clutter in the forge output)
-- A separate process that you can allocate however much memory/priority etc you like
-- Individual starting/stopping of ServerSync without needing to restart the Minecraft server
-
-Alternative server starting methods:
-- ServerSync can be placed in the mods folder to be loaded by forge when you start the Minecraft server (not recommended)
-  - Known Issues:
-    - Forge will complain about calling exit()
-    - The logging from SS will be haphazard throughout the Forge logs and is not really related, causing noise.
-    - ServerSync will be tied to the Minecraft server process & lifecycle
-
+Make sure that:
+- serversync.jar is in the base folder where minecraft lives (with mods & configs folder etc).
 
 ## Bonus optionals
-If you are on windows you can adapt my lazy server start script (put this in a .bat file), this would replace the standard start_server.bat.
-This script gives you a maintenance free way to start both serversync and forge without needing to update the script every time you update either forge or serversync.
+Example batch script for starting ServerySync in parallel with Forge Server.
 
 ````
 @echo off
