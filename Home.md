@@ -10,9 +10,6 @@
 #### Advanced
 - [Redirecting where files end up on the clients](https://github.com/superzanti/ServerSync/wiki/Redirecting-files)
 
-Make sure that:
-- serversync.jar is in the base folder where minecraft lives (with mods & configs folder etc).
-
 ## Bonus optionals
 Example batch script for starting ServerySync in parallel with Forge Server.
 
