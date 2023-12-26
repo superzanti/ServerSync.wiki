@@ -3,6 +3,7 @@
 
 ### Clients (i.e. the players)
 #### Basic
+- Put the app in the Minecraft root folder
 - Run ServerSync.jar (or ServerSyncClient.exe)
 #### Advanced
 - [Ignoring files during sync, e.g. don't delete my client mod](https://github.com/superzanti/ServerSync/wiki/Ignore-&-include-lists-examples)
